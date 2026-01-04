@@ -1,0 +1,33 @@
+.input-group{
+    display: flex;
+    flex-direction: column;
+    position: relative;
+}
+
+.input-label{
+    font-size: 13px;
+    position: absolute;
+    color: #6C25FF;
+    background-color: #F7F8F9;
+    top: -9px;
+    left: 9px;
+    padding: 0px 10px 0px 5px;
+}
+
+.required{
+    color: red;
+}
+
+.input-field{
+    width: 335px;
+    height: 40px;
+    border: 1px solid #CBCBCB;
+    border-radius: 6px;
+    font-size: 13px;
+    padding: 0 15px;
+    color: #1D2226;
+}
+
+.input-field:focus{
+    outline: none;
+}

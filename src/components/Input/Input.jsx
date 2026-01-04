@@ -1,0 +1,32 @@
+import "./Input.css";
+
+const Input = ({
+    label,
+    type = "text",
+    placeholder,
+    required = false,
+    value,
+    onChange,
+}) =>{
+    return(
+        <div className="input-group">
+            {label && (
+                <label className="input-label">
+                    {label}
+                    {required && <span className="required">*</span>}
+                </label>
+            )}
+            
+            <input 
+                type={type}
+                placeholder={placeholder}
+                value={value}
+                onChange={onChange}
+                className="input-field" 
+            />
+
+        </div>
+    );
+};
+
+export default Input;

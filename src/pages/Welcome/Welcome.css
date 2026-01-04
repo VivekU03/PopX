@@ -1,0 +1,33 @@
+.welcome{
+    
+    display: flex;
+    flex-flow: column;
+    justify-content: flex-end;
+    padding: 41px 20px;
+    min-height: 100vh;
+}
+
+.welcome h1{
+    font-size: 28px;
+    color: #1D2226;
+    font-weight: 500;
+    line-height: 17px;
+    margin-bottom: 8px;
+}
+
+.welcome p{
+    font-size: 18px;
+    font-weight: 400;
+    opacity: 0.6;
+    max-width: 232px;
+    text-align: left;
+    line-height: 26px;
+    letter-spacing: 0;
+    margin: 10px 0 29px 0;
+}
+
+.btn-wrap{
+    display: flex;
+    flex-flow: column;
+    gap: 10px;
+}

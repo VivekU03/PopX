@@ -1,0 +1,73 @@
+.sign-up-container{
+   padding: 40px 20px;;
+   display: flex;
+   min-height: 100vh;
+}
+
+.sign-up-container h2{
+    width: 188px;
+    font-size: 28px;
+    font-weight: 500;
+    line-height: 36px;
+    letter-spacing: 0;
+    margin-bottom: 31px;
+    
+}
+
+.sign-up-container .form-wrapper .input-wrap{
+    display: flex;
+    flex-flow: column;
+    gap: 29px;
+}
+
+.sign-up-container .radio-group .radio-label{
+    font-size: 13px;
+    color: #1D2226;
+    line-height: 17px;
+    text-align: left;
+    margin-top: 18px;
+}
+
+.sign-up-container .radio-group .required{
+    color: red;
+}
+
+.sign-up-container .radio-btn-option label input[type="radio"]{
+    height: 22px;
+    width: 22px;
+    accent-color: #6C25FF;
+    
+}
+
+.sign-up-container .radio-btn-option{
+    display: flex;
+    align-items: center;
+    gap: 23px;
+    margin-top: 13px;
+}
+
+.sign-up-container .radio-btn-option label{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #1D2226;
+    font-size: 14px;
+
+}
+
+.sign-up-container .form-wrapper{
+    display: flex;
+    flex-flow: column;
+    flex: 1;
+}
+
+.sign-up-container .form-wrapper .btn-wrap{
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    margin-top: auto;
+}
+
+
+
+

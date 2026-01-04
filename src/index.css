@@ -1,0 +1,32 @@
+@import url('https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
+
+
+
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  
+}
+
+body{
+  font-family: "Rubik", sans-serif;
+  background-color: #f2f2f2;
+  display: flex;
+  justify-content: center;
+}
+
+input,
+textarea,
+button,
+select {
+  font-family: "Rubik", sans-serif;
+}
+
+.app-wrapper{
+  width: 375px;
+  min-height: 100vh;
+  background-color: #F7F8F9;
+  box-shadow: rgba(0, 0, 0, 0.16) 0px 1px 4px;
+  overflow-y: auto;
+}

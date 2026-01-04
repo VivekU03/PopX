@@ -1,0 +1,31 @@
+.login-container{
+    padding: 40px 20px;
+}
+
+.login-container .form-wrapper h2{
+    font-size: 28px;
+    line-height: 36px;
+    letter-spacing: 0px;
+    width: 188px;
+    font-weight: 500;
+    text-align: left;
+    
+}
+
+.login-container .form-wrapper p{
+    font-size: 18px;
+    font-weight: 400;
+    opacity: 0.6;
+    max-width: 232px;
+    text-align: left;
+    line-height: 26px;
+    letter-spacing: 0;
+    margin: 14px 0 33px 0;
+}
+
+.login-container .form-wrapper .input-wrap{
+    display: flex;
+    flex-flow: column;
+    gap: 23px;
+    margin-bottom: 14px;
+}

@@ -1,0 +1,82 @@
+
+
+
+.account-wrapper .account-heading{
+    background-color: #FFFFFF;
+    box-shadow: 0px 3px 6px #00000007;
+    padding: 27px 15px;
+}
+
+.account-wrapper .account-heading h2{
+    font-size: 18px;
+    line-height: 21px;
+    letter-spacing: 0;
+    font-weight: 400;
+}
+
+.account-wrapper .profile-img-wrap .profile-img{
+    width: 76px;
+    height: 76px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.account-wrapper .profile-wrapper h3{
+    font-size: 15px;
+    color: #1D2226;
+    line-height: 19px;
+    font-weight: 500;
+    margin-bottom: 5px;
+}
+
+.account-wrapper .profile-wrapper p{
+    font-size: 14px;
+    color: #1D2226;
+    font-weight: 400;
+    line-height: 19px;
+
+}
+
+.account-wrapper .profile-wrapper{
+    display: flex;
+    gap: 20px;
+    padding: 25px 19px;
+}
+
+.account-wrapper .description{
+    width: 100%;
+    font-size: 14px;
+    line-height: 22px;
+    text-align: left;
+    color: #1D2226;
+    padding: 0 19px;
+    font-weight: 400;
+}
+
+.account-wrapper .profile-img-wrap{
+    position: relative;
+}
+
+.account-wrapper .profile-img-wrap .cam-icon{
+    position: absolute;
+    width: 21px;
+    height: 23px;
+    bottom: 7px;
+    right: -3px;
+}
+
+.account-wrapper .dashed-line{
+    border-top: 1px dashed #CBCBCB;
+    border-bottom: 1px dashed #CBCBCB;
+    width: 100%;
+    display: flex;
+    flex-grow: 1;
+    margin: 20px 0 40px 0;
+    
+}
+
+.account-wrapper{
+    display: flex;
+    flex-flow: column;
+    min-height: 100vh;
+}
